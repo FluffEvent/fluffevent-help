@@ -5,7 +5,7 @@ test('renders the home page', async ({ page }) =>
 	await page.goto('/')
 	await expect(page).toHaveTitle('Bienvenue | Fluff Event Help')
 	await expect(
-		page.getByText("Bienvenue sur le site d'aide de Fluff Event.", { exact: true }).first(),
+		page.getByText(/^Bienvenue sur le site d['’]aide de Fluff Event\.$/).first(),
 	).toBeVisible()
 });
 
