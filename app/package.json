@@ -35,11 +35,11 @@
     "@iconify-json/ic": "^1.2.4",
     "@iconify-json/mdi": "^1.2.3",
     "@iconify-json/ri": "^1.2.10",
-    "@iconify-json/simple-icons": "^1.2.107",
+    "@iconify-json/simple-icons": "^1.2.108",
     "@iconify-json/twemoji": "^1.2.5",
     "@iconify/tailwind4": "^1.2.3",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.5.3",
+    "astro": "^7.5.5",
     "sass": "^2.3.0",
     "tailwindcss": "^4.3.5",
     "yaml": "^2.9.1"
